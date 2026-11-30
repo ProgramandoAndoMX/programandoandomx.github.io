@@ -40,7 +40,7 @@
       <h2 id="h-en">English Version</h2>
 <p>Sheetify ("the app") turns your images into print-ready sheets: you pick a photo or picture, choose a paper size and a grid, and export the sheet as PNG, JPEG or PDF. The app is published by <strong>ProgramandoAndoMX</strong> ("we", "us", or "our").</p>
 <p>Contact: <strong>programandoando.mx@gmail.com</strong></p>
-<p>Your images stay on your device. We do not run servers, there are no accounts, and we never receive your photos. The app uses Google services for crash reports (section 5), usage statistics (section 6), optional rewarded ads (section 7) and purchases (section 8), explained below.</p>
+<p>Your images stay on your device. We do not run servers, there are no accounts, and we never receive your photos. The app uses Google services for crash reports (section 5), usage statistics (section 6), optional rewarded ads (section 7), purchases (section 8) and, for Pro, background removal (section 9), explained below.</p>
 <h3>1. Governing Language</h3>
 <p>This Privacy Policy has been drafted in English and translated into Spanish. In the event of any conflict, ambiguity, or inconsistency between the translated version and the English version, the <strong>English version shall prevail</strong> to the extent permitted by applicable law.</p>
 <h3>2. Quick Summary</h3>
@@ -51,11 +51,13 @@
 <li><strong>Crash reports and usage statistics:</strong> Google Firebase Crashlytics and Google Analytics for Firebase receive technical data and app usage events (never your images, file names or file paths) so we can fix bugs and improve the app.</li>
 <li><strong>Optional rewarded ads:</strong> on the free plan you may choose to watch an ad from Google AdMob to export without a watermark.</li>
 <li><strong>Purchases through Google Play:</strong> we never see your payment details.</li>
+<li><strong>Background removal (Pro) runs on your phone:</strong> your images and cutouts are never sent to Google or to us (section 9).</li>
 </ul>
 <h3>3. Your Images and Exported Files</h3>
 <ul>
 <li>Images you pick from your gallery or take with the camera are read and processed <strong>only on your device</strong>.</li>
 <li>The app keeps a few temporary copies in its own private storage on your device: the copy the photo picker makes of the image you choose (it keeps the original file name), HEIC/HEIF photos converted to JPEG so they can be processed, and your latest exported sheet. Android may clear them at any time, and clearing the app's data or uninstalling the app removes them.</li>
+<li>If you use background removal (Pro), the app also keeps a small black-and-white mask of each image you cut out, in its private storage. It is deleted when you turn the option off, remove or replace the image, or the next time the app starts if the image is gone.</li>
 <li>Exported sheets are saved only where you choose, or passed to the app you choose in the Android share menu. What happens after you share a file is governed by the app you shared it with.</li>
 <li>Images, file names and file paths are never included in crash reports, usage statistics or ad requests. Before an error report is sent, the app removes every file location from the error text.</li>
 </ul>
@@ -81,7 +83,7 @@
 <p>To understand which features are used and where things go wrong, the app uses <strong>Google Analytics for Firebase</strong>, provided by Google LLC as our service provider. It collects:</p>
 <ul>
 <li><strong>Screens opened:</strong> the editor (layout and export tabs), Settings and the image editing screen.</li>
-<li><strong>What you do in the app:</strong> adding images (from the gallery or the camera, whether it was a HEIC photo, how many, never the image itself), switching between one repeated image and a gallery, whether the Pro upgrade screen was opened (and from which button), the steps of a Pro purchase (started, completed, restored, cancelled, failed), whether a rewarded ad was shown, completed, failed or unavailable, and changes to the theme or language.</li>
+<li><strong>What you do in the app:</strong> adding images (from the gallery or the camera, whether it was a HEIC photo, how many, never the image itself), switching between one repeated image and a gallery, whether the Pro upgrade screen was opened (and from which button), the steps of a Pro purchase (started, completed, restored, cancelled, failed), whether a rewarded ad was shown, completed, failed or unavailable, whether the background removal option was used and how it ended (worked, no subject found, model not ready or error) with a rough time range, and changes to the theme or language.</li>
 <li><strong>Exports:</strong> the settings used (format, resolution, paper size and orientation, grid type, and how many cells, images and pages), whether Pro was active, how long the export took, what you did with the result (saved, shared or closed it), and, if it failed, a general reason (image could not be read, not enough memory, file problem or other).</li>
 <li><strong>A heavy-export warning:</strong> when the app warns that an export may need a lot of memory, the resolution and a rough device class (low, medium or high, based on the number of processor cores).</li>
 <li><strong>Standard Analytics events:</strong> Google Analytics also records its usual events, such as first open and sessions.</li>
@@ -103,29 +105,37 @@
 <p>For more information, see <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
 <h3>8. Purchases (Google Play Billing)</h3>
 <p>The Pro upgrade is a one-time purchase handled entirely by Google Play. We never receive or store your payment details. The app only receives confirmation from Google Play that the purchase is valid, so it can unlock Pro features. Each time the app starts, it asks Google Play again whether this account owns Pro, so Pro comes back after a reinstall or a new phone. The "Restore purchase" button does the same on request.</p>
-<h3>9. Device Permissions</h3>
+<h3>9. Background Removal (Pro): Google ML Kit</h3>
+<p>Background removal is a Pro feature. It runs <strong>entirely on your phone</strong> with <strong>Google ML Kit</strong> (subject segmentation). Your images and the cutouts are never sent to Google or to us.</p>
+<ul>
+<li><strong>The model:</strong> it is not part of the app. Google Play services downloads it when you install or update the app, or the first time you use the feature, and keeps it up to date. Until it has arrived, the feature asks you to try again later. After that it works offline.</li>
+<li><strong>What Google receives:</strong> ML Kit sends Google technical information about how the feature performs: device and app information, an installation identifier, the feature version, timing and error codes. Google uses it for diagnostics and to improve ML Kit. It does not include your images or the cutouts.</li>
+<li><strong>What stays on your phone:</strong> a small mask of each cutout image (section 3).</li>
+</ul>
+<p>For details, see the <a href="https://developers.google.com/ml-kit/terms" rel="noopener">ML Kit terms</a>.</p>
+<h3>10. Device Permissions</h3>
 <p>The Android app asks for these permissions:</p>
 <ul>
 <li><strong>Camera:</strong> only when you choose to take a photo for a sheet. The photo stays on your device.</li>
 <li><strong>Read your photos and images:</strong> to open the images you choose. On recent Android versions the system photo picker gives the app only the images you select.</li>
 <li><strong>Save files on older phones (Android 10 and earlier):</strong> to save exported sheets.</li>
-<li><strong>Internet and network status:</strong> for crash reports, usage statistics, ads and purchases. Creating and exporting sheets works fully offline.</li>
+<li><strong>Internet and network status:</strong> for crash reports, usage statistics, ads, purchases and the background removal model download. Creating and exporting sheets works fully offline.</li>
 <li><strong>Advertising ID and Android's ad features:</strong> used by the ads SDK as described in section 7.</li>
 <li><strong>Google Play purchases:</strong> to buy and restore the Pro upgrade.</li>
 <li><strong>How the app was installed:</strong> lets Google Analytics know where the install came from (section 6).</li>
 <li><strong>Keep awake and background tasks:</strong> added by Google libraries to finish short jobs, such as sending a report. They give no access to your data.</li>
 </ul>
 <p>The app does not request access to your microphone, contacts or precise location.</p>
-<h3>10. Children's Privacy</h3>
+<h3>11. Children's Privacy</h3>
 <p>Sheetify is a general-audience tool and is not directed to children under 13 (or the applicable age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, contact us at <strong>programandoando.mx@gmail.com</strong> and we will delete it.</p>
-<h3>11. Data Retention and Your Rights</h3>
-<p>We do not operate our own servers and do not store your personal data or images. Settings and temporary files stay on your device (sections 3 and 4). Crash reports are stored by Google Firebase Crashlytics and deleted automatically according to Google's retention schedule (currently 90 days). Usage statistics are kept by Google Analytics for the retention period set in our Analytics property (2 months for event-level data by default). Data processed by Google AdMob and Google Play is kept by Google under its own policies.</p>
+<h3>12. Data Retention and Your Rights</h3>
+<p>We do not operate our own servers and do not store your personal data or images. Settings and temporary files stay on your device (sections 3 and 4). Crash reports are stored by Google Firebase Crashlytics and deleted automatically according to Google's retention schedule (currently 90 days). Usage statistics are kept by Google Analytics for the retention period set in our Analytics property (2 months for event-level data by default). Data processed by Google AdMob and Google Play is kept by Google under its own policies, and so is the technical information Google ML Kit receives (section 9).</p>
 <p>Depending on your jurisdiction, you may have rights to access, correct or delete your data. For any privacy question or request, contact us at <strong>programandoando.mx@gmail.com</strong>.</p>
-<h3>12. External Links</h3>
+<h3>13. External Links</h3>
 <p>The app may open your email app (to contact us) and this policy in your web browser, and tapping an ad may open the web browser or the Google Play Store. The app has no social media integrations.</p>
-<h3>13. Policy Updates</h3>
+<h3>14. Policy Updates</h3>
 <p>We may update this Privacy Policy to reflect app updates or legal requirements. Revised versions will show an updated "Last updated" date at the top of this document. Significant changes will be noted in the app's Google Play Store listing updates.</p>
-<h3>14. Contact Us</h3>
+<h3>15. Contact Us</h3>
 <p><strong>ProgramandoAndoMX</strong><br>
 Email: <strong>programandoando.mx@gmail.com</strong></p>
     </div>
@@ -136,7 +146,7 @@ Email: <strong>programandoando.mx@gmail.com</strong></p>
       <h2 id="h-es">Versión en Español</h2>
 <p>Sheetify ("la aplicación") convierte sus imágenes en hojas listas para imprimir: usted elige una foto o imagen, un tamaño de papel y una cuadrícula, y exporta la hoja en PNG, JPEG o PDF. La aplicación es publicada por <strong>ProgramandoAndoMX</strong> ("nosotros").</p>
 <p>Contacto: <strong>programandoando.mx@gmail.com</strong></p>
-<p>Sus imágenes se quedan en su dispositivo. No operamos servidores, no hay cuentas y nunca recibimos sus fotos. La aplicación usa servicios de Google para informes de fallos (sección 5), estadísticas de uso (sección 6), anuncios con recompensa opcionales (sección 7) y compras (sección 8), explicados más abajo.</p>
+<p>Sus imágenes se quedan en su dispositivo. No operamos servidores, no hay cuentas y nunca recibimos sus fotos. La aplicación usa servicios de Google para informes de fallos (sección 5), estadísticas de uso (sección 6), anuncios con recompensa opcionales (sección 7), compras (sección 8) y, en Pro, eliminación de fondo (sección 9), explicados más abajo.</p>
 <h3>1. Idioma Prevaleciente</h3>
 <p>Esta Política de Privacidad ha sido redactada en inglés y traducida al español. En caso de cualquier conflicto, ambigüedad o inconsistencia entre la versión traducida y la versión en inglés, <strong>prevalecerá la versión en inglés</strong> en la medida en que lo permita la legislación aplicable.</p>
 <h3>2. Resumen</h3>
@@ -147,11 +157,13 @@ Email: <strong>programandoando.mx@gmail.com</strong></p>
 <li><strong>Informes de fallos y estadísticas de uso:</strong> Google Firebase Crashlytics y Google Analytics para Firebase reciben datos técnicos y eventos de uso de la app (nunca sus imágenes, nombres de archivo ni rutas de archivo) para que podamos corregir errores y mejorar la app.</li>
 <li><strong>Anuncios con recompensa opcionales:</strong> en el plan gratuito puede elegir ver un anuncio de Google AdMob para exportar sin marca de agua.</li>
 <li><strong>Compras con Google Play:</strong> nunca vemos sus datos de pago.</li>
+<li><strong>La eliminación de fondo (Pro) se hace en su teléfono:</strong> sus imágenes y recortes nunca se envían a Google ni a nosotros (sección 9).</li>
 </ul>
 <h3>3. Sus Imágenes y Archivos Exportados</h3>
 <ul>
 <li>Las imágenes que elige de su galería o toma con la cámara se leen y procesan <strong>solo en su dispositivo</strong>.</li>
 <li>La app guarda algunas copias temporales en su propio almacenamiento privado, en su dispositivo: la copia que hace el selector de fotos de la imagen que usted elige (conserva el nombre original del archivo), las fotos HEIC/HEIF convertidas a JPEG para poder procesarlas y su última hoja exportada. Android puede borrarlas en cualquier momento, y borrar los datos de la app o desinstalarla las elimina.</li>
+<li>Si usa la eliminación de fondo (Pro), la app también guarda en su almacenamiento privado una pequeña máscara en blanco y negro de cada imagen recortada. Se borra cuando desactiva la opción, quita o reemplaza la imagen, o la próxima vez que se inicia la app si la imagen ya no está.</li>
 <li>Las hojas exportadas se guardan solo donde usted elija, o se pasan a la app que elija en el menú para compartir de Android. Lo que ocurra después de compartir un archivo depende de la app con la que lo compartió.</li>
 <li>Las imágenes, nombres de archivo y rutas nunca se incluyen en los informes de fallos, las estadísticas de uso ni las solicitudes de anuncios. Antes de enviar un informe de error, la app quita toda ubicación de archivo del texto del error.</li>
 </ul>
@@ -177,7 +189,7 @@ Email: <strong>programandoando.mx@gmail.com</strong></p>
 <p>Para entender qué funciones se usan y dónde hay problemas, la app usa <strong>Google Analytics para Firebase</strong>, de Google LLC, como nuestro proveedor de servicios. Recopila:</p>
 <ul>
 <li><strong>Pantallas abiertas:</strong> el editor (pestañas de diseño y de exportación), Ajustes y la pantalla de edición de imagen.</li>
-<li><strong>Lo que hace en la app:</strong> agregar imágenes (desde la galería o la cámara, si era una foto HEIC, cuántas, nunca la imagen), cambiar entre una imagen repetida y una galería, si se abrió la pantalla de mejora a Pro (y desde qué botón), los pasos de una compra Pro (iniciada, completada, restaurada, cancelada, fallida), si un anuncio con recompensa se mostró, se completó, falló o no estaba disponible, y cambios de tema o idioma.</li>
+<li><strong>Lo que hace en la app:</strong> agregar imágenes (desde la galería o la cámara, si era una foto HEIC, cuántas, nunca la imagen), cambiar entre una imagen repetida y una galería, si se abrió la pantalla de mejora a Pro (y desde qué botón), los pasos de una compra Pro (iniciada, completada, restaurada, cancelada, fallida), si un anuncio con recompensa se mostró, se completó, falló o no estaba disponible, si se usó la opción de eliminar fondo y cómo terminó (funcionó, no se encontró un sujeto, modelo no listo o error) con un rango de tiempo aproximado, y cambios de tema o idioma.</li>
 <li><strong>Exportaciones:</strong> los ajustes usados (formato, resolución, tamaño y orientación del papel, tipo de cuadrícula, y cuántas celdas, imágenes y páginas), si Pro estaba activo, cuánto tardó la exportación, qué hizo usted con el resultado (guardarlo, compartirlo o cerrarlo) y, si falló, un motivo general (no se pudo leer la imagen, memoria insuficiente, problema con el archivo u otro).</li>
 <li><strong>Aviso de exportación pesada:</strong> cuando la app avisa que una exportación puede necesitar mucha memoria, la resolución y una clase aproximada del dispositivo (baja, media o alta, según el número de núcleos del procesador).</li>
 <li><strong>Eventos estándar de Analytics:</strong> Google Analytics también registra sus eventos habituales, como la primera apertura y las sesiones.</li>
@@ -199,29 +211,37 @@ Email: <strong>programandoando.mx@gmail.com</strong></p>
 <p>Para más información, consulte la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">Política de Privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites?hl=es" rel="noopener">cómo usa Google la información de las apps que usan sus servicios</a>.</p>
 <h3>8. Compras (Facturación de Google Play)</h3>
 <p>La mejora Pro es una compra única gestionada por completo por Google Play. Nunca recibimos ni guardamos sus datos de pago. La app solo recibe de Google Play la confirmación de que la compra es válida, para desbloquear las funciones Pro. Cada vez que la app inicia, vuelve a preguntar a Google Play si esta cuenta tiene Pro, así que Pro regresa tras reinstalar o cambiar de teléfono. El botón "Restaurar compra" hace lo mismo a petición.</p>
-<h3>9. Permisos del Dispositivo</h3>
+<h3>9. Eliminación de Fondo (Pro): Google ML Kit</h3>
+<p>La eliminación de fondo es una función Pro. Se ejecuta <strong>por completo en su teléfono</strong> con <strong>Google ML Kit</strong> (segmentación de sujetos). Sus imágenes y los recortes nunca se envían a Google ni a nosotros.</p>
+<ul>
+<li><strong>El modelo:</strong> no forma parte de la app. Los servicios de Google Play lo descargan al instalar o actualizar la app, o la primera vez que usa la función, y lo mantienen actualizado. Mientras no haya llegado, la función le pide intentarlo de nuevo más tarde. Después funciona sin conexión.</li>
+<li><strong>Lo que recibe Google:</strong> ML Kit envía a Google información técnica sobre el rendimiento de la función: información del dispositivo y de la app, un identificador de instalación, la versión de la función, tiempos y códigos de error. Google la usa para diagnóstico y para mejorar ML Kit. No incluye sus imágenes ni los recortes.</li>
+<li><strong>Lo que se queda en su teléfono:</strong> una pequeña máscara de cada imagen recortada (sección 3).</li>
+</ul>
+<p>Para más detalles, consulte los <a href="https://developers.google.com/ml-kit/terms" rel="noopener">términos de ML Kit</a>.</p>
+<h3>10. Permisos del Dispositivo</h3>
 <p>La app de Android pide estos permisos:</p>
 <ul>
 <li><strong>Cámara:</strong> solo cuando elige tomar una foto para una hoja. La foto permanece en su dispositivo.</li>
 <li><strong>Leer sus fotos e imágenes:</strong> para abrir las imágenes que elige. En versiones recientes de Android, el selector de fotos del sistema solo da a la app las imágenes que usted selecciona.</li>
 <li><strong>Guardar archivos en teléfonos antiguos (Android 10 o anterior):</strong> para guardar las hojas exportadas.</li>
-<li><strong>Internet y estado de la red:</strong> para informes de fallos, estadísticas de uso, anuncios y compras. Crear y exportar hojas funciona completamente sin conexión.</li>
+<li><strong>Internet y estado de la red:</strong> para informes de fallos, estadísticas de uso, anuncios, compras y la descarga del modelo de eliminación de fondo. Crear y exportar hojas funciona completamente sin conexión.</li>
 <li><strong>ID de publicidad y funciones de anuncios de Android:</strong> los usa el SDK de anuncios como se describe en la sección 7.</li>
 <li><strong>Compras de Google Play:</strong> para comprar y restaurar la mejora Pro.</li>
 <li><strong>Cómo se instaló la app:</strong> permite a Google Analytics saber de dónde vino la instalación (sección 6).</li>
 <li><strong>Mantener activo y tareas en segundo plano:</strong> los agregan bibliotecas de Google para terminar trabajos cortos, como enviar un informe. No dan acceso a sus datos.</li>
 </ul>
 <p>La app no solicita acceso a su micrófono, contactos ni ubicación precisa.</p>
-<h3>10. Privacidad Infantil</h3>
+<h3>11. Privacidad Infantil</h3>
 <p>Sheetify es una herramienta para público general y no está dirigida a niños menores de 13 años (o la edad aplicable en su jurisdicción). No recopilamos a sabiendas información personal de niños. Si cree que un niño nos ha proporcionado información personal, contáctenos en <strong>programandoando.mx@gmail.com</strong> y la eliminaremos.</p>
-<h3>11. Retención de Datos y sus Derechos</h3>
-<p>No operamos servidores propios ni guardamos sus datos personales o imágenes. Los ajustes y los archivos temporales permanecen en su dispositivo (secciones 3 y 4). Los informes de fallos se guardan en Google Firebase Crashlytics y se eliminan automáticamente según el programa de retención de Google (actualmente 90 días). Las estadísticas de uso se conservan en Google Analytics durante el periodo configurado en nuestra propiedad de Analytics (2 meses para datos a nivel de evento, por defecto). Los datos que procesan Google AdMob y Google Play los conserva Google según sus propias políticas.</p>
+<h3>12. Retención de Datos y sus Derechos</h3>
+<p>No operamos servidores propios ni guardamos sus datos personales o imágenes. Los ajustes y los archivos temporales permanecen en su dispositivo (secciones 3 y 4). Los informes de fallos se guardan en Google Firebase Crashlytics y se eliminan automáticamente según el programa de retención de Google (actualmente 90 días). Las estadísticas de uso se conservan en Google Analytics durante el periodo configurado en nuestra propiedad de Analytics (2 meses para datos a nivel de evento, por defecto). Los datos que procesan Google AdMob y Google Play los conserva Google según sus propias políticas, igual que la información técnica que recibe Google ML Kit (sección 9).</p>
 <p>Según su jurisdicción, puede tener derecho a acceder, corregir o eliminar sus datos. Para cualquier pregunta o solicitud sobre privacidad, contáctenos en <strong>programandoando.mx@gmail.com</strong>.</p>
-<h3>12. Enlaces Externos</h3>
+<h3>13. Enlaces Externos</h3>
 <p>La app puede abrir su app de correo (para contactarnos) y esta política en su navegador web, y tocar un anuncio puede abrir el navegador web o Google Play Store. La app no tiene integraciones con redes sociales.</p>
-<h3>13. Cambios a esta Política</h3>
+<h3>14. Cambios a esta Política</h3>
 <p>Podemos actualizar esta política para reflejar cambios en la app o requisitos legales. Las versiones revisadas mostrarán una fecha de "Última actualización" nueva al inicio de este documento. Los cambios importantes se notificarán en las novedades de la ficha de Google Play Store.</p>
-<h3>14. Contacto</h3>
+<h3>15. Contacto</h3>
 <p><strong>ProgramandoAndoMX</strong><br>
 Correo electrónico: <strong>programandoando.mx@gmail.com</strong></p>
     </div>
