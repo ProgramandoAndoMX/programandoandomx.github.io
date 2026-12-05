@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bee-Smart: Android app case study | ProgramandoAndo</title>
+<meta name="description" content="Bee-Smart: English spelling practice for kids with offline, on-device speech recognition, built with Flutter. Stack, decisions and how it ships.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111a2e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://programandoandomx.github.io/en/apps/bee-smart/">
+<link rel="alternate" hreflang="es" href="https://programandoandomx.github.io/apps/bee-smart/">
+<link rel="alternate" hreflang="en" href="https://programandoandomx.github.io/en/apps/bee-smart/">
+<link rel="alternate" hreflang="x-default" href="https://programandoandomx.github.io/apps/bee-smart/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProgramandoAndo">
+<meta property="og:title" content="Bee-Smart: Android app case study | ProgramandoAndo">
+<meta property="og:description" content="Bee-Smart: English spelling practice for kids with offline, on-device speech recognition, built with Flutter. Stack, decisions and how it ships.">
+<meta property="og:url" content="https://programandoandomx.github.io/en/apps/bee-smart/">
+<meta property="og:image" content="https://programandoandomx.github.io/assets/img/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="/en/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="mark-bg" width="32" height="32" rx="6"/><path class="mark-fg" d="M11 24V8h6.5a5 5 0 0 1 0 10H11"/><rect class="mark-dot" x="20" y="20" width="4" height="4"/></svg>ProgramandoAndo</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/en/#servicios">Services</a></li>
+        <li><a href="/en/apps/" aria-current="page">Apps</a></li>
+        <li><a href="/en/about/">About</a></li>
+        <li><a href="/en/#contacto">Contact</a></li>
+        <li><a href="/apps/bee-smart/" hreflang="es" lang="es">ES</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="container">
+    <p class="breadcrumb"><a href="/en/apps/">Apps</a> / Bee-Smart</p>
+    <section class="app-hero" aria-labelledby="h-app">
+      <div>
+        <div class="app-head">
+          <img class="app-icon" src="/assets/img/bee-smart.webp" width="72" height="72" alt="Bee-Smart icon: a bee with round glasses in front of a honeycomb">
+          <span class="badge soon">In closed testing on Google Play</span>
+        </div>
+        <h1 id="h-app">Bee-Smart</h1>
+        <p class="lead">English spelling-bee practice for primary school students in Mexico: hear the word, then spell it by typing or out loud, letter by letter. Works offline, with no accounts.</p>
+        <ul class="tags"><li>Android</li><li>Flutter</li><li>Speech recognition</li><li>Kids</li></ul>
+        <div class="actions">
+          <a class="btn" href="#screens">See it in screenshots</a>
+          <a class="btn-link" href="https://programandoandomx.github.io/bee-smart/privacidad/">Privacy policy <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-shots">
+        <img class="shot" src="/assets/img/apps/bee-smart-home.webp" width="400" height="793" alt="Home screen: the bee mascot says hello above practice lists for ages 6 to 7">
+        <img class="shot" src="/assets/img/apps/bee-smart-speak.webp" width="400" height="793" alt="Speak mode: the app heard the letter R and waits for the next ones">
+      </div>
+    </section>
+    <ul class="facts" aria-label="Key facts">
+      <li><strong>Flutter · Android</strong><span>one codebase</span></li>
+      <li><strong>Closed testing</strong><span>Google Play, production next</span></li>
+      <li><strong>es · en</strong><span>Spanish interface, English words</span></li>
+      <li><strong>No accounts</strong><span>nothing about the child is stored</span></li>
+    </ul>
+  </div>
+
+  <section class="section" id="screens" aria-labelledby="h-screens">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">See it work</p>
+        <h2 id="h-screens">The full flow, without installing anything</h2>
+        <p>Pick a list, hear the word, spell it by typing or by speaking.</p>
+      </div>
+      <ul class="gallery" tabindex="0" aria-label="Screenshots, scroll sideways">
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-home.webp" width="400" height="793" loading="lazy" alt="Home with lists by category: toys, family, professions, food"><figcaption>Lists by age group and category</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-list.webp" width="400" height="793" loading="lazy" alt="Family list detail: new, in-practice and mastered words"><figcaption>Progress per word</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-write.webp" width="400" height="793" loading="lazy" alt="Write mode: the word slide typed and marked correct"><figcaption>Spell it by typing</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-speak.webp" width="400" height="793" loading="lazy" alt="Speak mode: the app heard one letter and shows boxes for the rest"><figcaption>Spell it out loud</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-feedback.webp" width="400" height="793" loading="lazy" alt="Feedback: what you said compared with the correct spelling"><figcaption>What you said, and the right spelling</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="h-what">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What it does</p>
+        <h2 id="h-what">Competition practice, at home or at school</h2>
+      </div>
+      <ul class="rows">
+        <li><h3>Lists</h3><p>Free lists by age group and category, plus one list of your own. The app tracks which words are new, in practice or mastered.</p></li>
+        <li><h3>Two ways to spell</h3><p>By typing, or by saying the letters out loud as in the competition. Each word is pronounced by the phone's own English voice.</p></li>
+        <li><h3>Pro for the family</h3><p>One payment: unlimited custom lists and scanning a printed list. No ads, no subscriptions.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-eng">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Under the hood</p>
+        <h2 id="h-eng">Stack and architecture</h2>
+        <p>What it is built with, and why.</p>
+      </div>
+      <dl class="spec">
+        <div><dt>Framework</dt><dd><strong>Flutter and Dart</strong>, Android first. All Dart code is cross-platform; speak mode is Android-only for now.</dd></div>
+        <div><dt>Core</dt><dd>The practice engine is <strong>pure Dart</strong> with no Flutter dependency; <strong>Riverpod</strong> and go_router in the app layer.</dd></div>
+        <div><dt>Speech recognition</dt><dd><strong>Vosk</strong>, with an English model bundled in the app, called from Dart through <strong>FFI</strong> in its own isolate. It loads the first time a child chooses to speak and is freed when they leave.</dd></div>
+        <div><dt>Text recognition</dt><dd><strong>Google ML Kit</strong>, with its bundled Latin model, reads a photographed list; the photo is deleted as soon as it is done.</dd></div>
+        <div><dt>Pronunciation</dt><dd>The device's English text-to-speech: no recordings, no external service.</dd></div>
+        <div><dt>Purchases</dt><dd><strong>Google Play Billing</strong> for the one-time Pro, with restore, and <strong>signed unlock codes</strong> verified offline. Every Pro check goes through one entitlement service.</dd></div>
+        <div><dt>Operations</dt><dd>Firebase <strong>Crashlytics</strong> with technical state only; no analytics.</dd></div>
+        <div><dt>Backend</dt><dd><strong>None.</strong> No accounts and no servers; running cost is zero.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="h-dec">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Decisions</p>
+        <h2 id="h-dec">Three choices that shaped it</h2>
+      </div>
+      <ul class="cards">
+        <li><span class="kicker">Privacy</span><h3>A child's voice stays on the phone</h3><p>Speech recognition runs on the device; audio is processed in memory and dropped. It also works in a classroom without Wi-Fi and costs nothing per use.</p></li>
+        <li><span class="kicker">Performance</span><h3>A native engine, isolated</h3><p>Vosk decoding runs in its own isolate through FFI, so the UI never stutters. The model loads only when it is needed and is freed afterwards.</p></li>
+        <li><span class="kicker">Architecture</span><h3>One gate for Pro</h3><p>The Play purchase, signed codes and, later, school licences all feed one entitlement service. No screen checks a purchase directly.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-del">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Quality and delivery</p>
+        <h2 id="h-del">How it gets to production</h2>
+      </div>
+      <dl class="spec">
+        <div><dt>Checks</dt><dd>Strict static analysis and automated tests on every change; the practice engine is tested apart from the UI. An automated check of the built package confirms the native engine is included.</dd></div>
+        <div><dt>Risk-based changes</dt><dd>Purchases, speech and microphone, native code, children's data and release work get an extra review pass and a check on real phones.</dd></div>
+        <div><dt>Release routine</dt><dd>Signed bundle, a closed test on Google Play before production, and a debug build that installs beside the release app on the same phone.</dd></div>
+        <div><dt>Children's data</dt><dd>No accounts, names or recordings. A parental gate before purchases and any link that leaves the app. Policy: <a href="https://programandoandomx.github.io/bee-smart/privacidad/">Bee-Smart privacy</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" aria-labelledby="h-contact">
+    <div class="container">
+      <p class="eyebrow">Your project</p>
+      <h2 id="h-contact">Need a mobile app taken from idea to the store?</h2>
+      <p>I design, build and ship Flutter apps with the process shown here. A few lines about your context are enough to start.</p>
+      <a class="btn" href="mailto:programandoando.mx@gmail.com?subject=Mobile%20project&amp;body=Company%3A%0AWhat%20you%20need%3A%0APlatforms%20%28Android%20/%20iOS%20/%20web%29%3A%0AIntegrations%20or%20backend%3A%0ATimeline%3A%0A">Email a project brief</a>
+      <ul class="social">
+        <li><a href="/en/apps/">See the other apps</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 ProgramandoAndo · No cookies, no trackers.</p>
+    <ul>
+      <li><a href="https://programandoandomx.github.io/recreo-mental-privacy/">Recreo Mental privacy</a></li>
+      <li><a href="https://programandoandomx.github.io/sheetify-privacy/">Sheetify privacy</a></li>
+      <li><a href="https://programandoandomx.github.io/bee-smart/privacidad/">Bee-Smart privacy</a></li>
+      <li><a href="/apps/bee-smart/" hreflang="es" lang="es">Español</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

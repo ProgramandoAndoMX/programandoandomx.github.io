@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheetify: Android app case study | ProgramandoAndo</title>
+<meta name="description" content="Sheetify: a Flutter app for Android that turns one image into a print-ready sheet at exact paper size, processed on the phone. Stack, decisions and how it ships.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111a2e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://programandoandomx.github.io/en/apps/sheetify/">
+<link rel="alternate" hreflang="es" href="https://programandoandomx.github.io/apps/sheetify/">
+<link rel="alternate" hreflang="en" href="https://programandoandomx.github.io/en/apps/sheetify/">
+<link rel="alternate" hreflang="x-default" href="https://programandoandomx.github.io/apps/sheetify/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProgramandoAndo">
+<meta property="og:title" content="Sheetify: Android app case study | ProgramandoAndo">
+<meta property="og:description" content="Sheetify: a Flutter app for Android that turns one image into a print-ready sheet at exact paper size, processed on the phone. Stack, decisions and how it ships.">
+<meta property="og:url" content="https://programandoandomx.github.io/en/apps/sheetify/">
+<meta property="og:image" content="https://programandoandomx.github.io/assets/img/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="/en/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="mark-bg" width="32" height="32" rx="6"/><path class="mark-fg" d="M11 24V8h6.5a5 5 0 0 1 0 10H11"/><rect class="mark-dot" x="20" y="20" width="4" height="4"/></svg>ProgramandoAndo</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/en/#servicios">Services</a></li>
+        <li><a href="/en/apps/" aria-current="page">Apps</a></li>
+        <li><a href="/en/about/">About</a></li>
+        <li><a href="/en/#contacto">Contact</a></li>
+        <li><a href="/apps/sheetify/" hreflang="es" lang="es">ES</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="container">
+    <p class="breadcrumb"><a href="/en/apps/">Apps</a> / Sheetify</p>
+    <section class="app-hero" aria-labelledby="h-app">
+      <div>
+        <div class="app-head">
+          <img class="app-icon" src="/assets/img/sheetify.webp" width="72" height="72" alt="Sheetify icon: a grid of six squares, one of them lime green">
+          <span class="badge">On Google Play</span>
+        </div>
+        <h1 id="h-app">Sheetify</h1>
+        <p class="lead">Turn one image into a print-ready sheet at exact physical size: photos, cutouts, cake toppers, card sheets. The image is processed on the phone and never uploaded.</p>
+        <ul class="tags"><li>Android</li><li>Flutter</li><li>On-device ML</li><li>In-app purchase</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.programandoandomx.sheetify">View on Google Play <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+          <a class="btn-link" href="#screens">See it in screenshots <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-shots">
+        <img class="shot" src="/assets/img/apps/sheetify-layout.webp" width="400" height="867" alt="Layout screen: six round tokens on a paper preview, with a 2 by 3 grid control">
+        <img class="shot" src="/assets/img/apps/sheetify-cutout.webp" width="400" height="867" alt="Edit screen: a wizard illustration with its background removed, shown on a transparency checkerboard">
+      </div>
+    </section>
+    <ul class="facts" aria-label="Key facts">
+      <li><strong>Flutter · Android</strong><span>one codebase</span></li>
+      <li><strong>Live on Google Play</strong><span>free, with a Pro upgrade</span></li>
+      <li><strong>en · es · fr · pt</strong><span>four languages</span></li>
+      <li><strong>On-device</strong><span>no backend of our own</span></li>
+    </ul>
+  </div>
+
+  <section class="section" id="screens" aria-labelledby="h-screens">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">See it work</p>
+        <h2 id="h-screens">The full flow, without installing anything</h2>
+        <p>Pick an image, set the grid and paper, remove the background if needed, export.</p>
+      </div>
+      <ul class="gallery" tabindex="0" aria-label="Screenshots, scroll sideways">
+        <li><figure><img class="shot" src="/assets/img/apps/sheetify-layout.webp" width="400" height="867" loading="lazy" alt="Layout: copies of one image in a grid on the paper preview"><figcaption>Copy grid: one image, many copies</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/sheetify-gallery.webp" width="400" height="867" loading="lazy" alt="Gallery mode: four different images arranged on one sheet"><figcaption>Gallery: different images on one sheet</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/sheetify-cutout.webp" width="400" height="867" loading="lazy" alt="Background removed from an illustration, shown on a checkerboard"><figcaption>Background removal, on the phone</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/sheetify-export.webp" width="400" height="867" loading="lazy" alt="Export tab with PNG, PDF and JPEG formats and a 300 DPI quality option"><figcaption>Export: PNG, JPEG or PDF</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/sheetify-result.webp" width="400" height="867" loading="lazy" alt="The exported sheet opened in a file viewer: six round character tokens"><figcaption>The result, ready to print</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="h-what">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What it does</p>
+        <h2 id="h-what">Exact-size sheets from a phone</h2>
+      </div>
+      <ul class="rows">
+        <li><h3>Layout</h3><p>Paper size, orientation and a columns × rows grid, with gutter and margin in millimetres. One image repeated, or a gallery of different ones.</p></li>
+        <li><h3>Cutouts</h3><p>Background removal for tokens and toppers, so the subject sits on transparent or white paper.</p></li>
+        <li><h3>Export</h3><p>PNG, JPEG or PDF at the paper's real size. Pro adds the highest resolution, bleed and crop marks, and removes the watermark.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-eng">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Under the hood</p>
+        <h2 id="h-eng">Stack and architecture</h2>
+        <p>What it is built with, and why.</p>
+      </div>
+      <dl class="spec">
+        <div><dt>Framework</dt><dd><strong>Flutter and Dart</strong>, published on Android; the same codebase can target iOS and web.</dd></div>
+        <div><dt>State</dt><dd><strong>Riverpod</strong>, with plain notifiers and no code generation.</dd></div>
+        <div><dt>Rendering</dt><dd>Layout and crop math is <strong>pure Dart</strong>, kept apart from the UI. Sheets render in a background <strong>isolate</strong>, so the screen stays responsive on large exports and low-end phones.</dd></div>
+        <div><dt>On-device ML</dt><dd><strong>Google ML Kit</strong> subject segmentation finds the subject and removes the background on the phone: no image upload, no cloud API bill.</dd></div>
+        <div><dt>Export</dt><dd>PNG, JPEG and PDF at exact physical size; iPhone HEIC photos are converted on import.</dd></div>
+        <div><dt>Monetisation</dt><dd><strong>Google Play Billing</strong> for a one-time Pro purchase, and <strong>rewarded ads</strong> (AdMob) as the free way to drop the watermark.</dd></div>
+        <div><dt>Operations</dt><dd>Firebase <strong>Crashlytics</strong> for crashes and Analytics for usage, both disclosed in the privacy policy and the Play Data safety form.</dd></div>
+        <div><dt>Localisation</dt><dd>English, Spanish, French and Portuguese from one set of translation files.</dd></div>
+        <div><dt>Backend</dt><dd><strong>None of our own.</strong> The work happens on the device, so there is no server to run or secure, and little personal data to protect.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="h-dec">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Decisions</p>
+        <h2 id="h-dec">Three choices that shaped it</h2>
+      </div>
+      <ul class="cards">
+        <li><span class="kicker">Privacy</span><h3>On the device, not in the cloud</h3><p>People print personal photos. Processing them locally, background removal included, removes the upload step, the server bill and most of the privacy surface.</p></li>
+        <li><span class="kicker">Performance</span><h3>Heavy work off the UI thread</h3><p>A sheet at print resolution is tens of megapixels. Rendering in an isolate keeps the preview smooth on low-end phones; performance is judged on release-mode builds, never debug.</p></li>
+        <li><span class="kicker">Store compliance</span><h3>A rejection turned into a guardrail</h3><p>Google Play rejected a release over photo permissions. The fix: declare none and use the system photo picker, with an automated check that fails if a library ever adds a media permission back.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-del">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Quality and delivery</p>
+        <h2 id="h-del">How it gets to production</h2>
+      </div>
+      <dl class="spec">
+        <div><dt>Checks</dt><dd>Static analysis and automated tests gate every release. Each feature ships with its tests; each bug fix gets a regression test.</dd></div>
+        <div><dt>Risk-based changes</dt><dd>Billing, export and privacy work gets an extra review pass and a check on a release build on real phones, a high-end and a low-end one.</dd></div>
+        <div><dt>Release routine</dt><dd>Signed app bundle and a written store checklist. The privacy policy, the Data safety form and the app's permissions are kept in step.</dd></div>
+        <div><dt>Privacy</dt><dd>The policy is generated from one source file and published on this site: <a href="https://programandoandomx.github.io/sheetify-privacy/">Sheetify privacy</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" aria-labelledby="h-contact">
+    <div class="container">
+      <p class="eyebrow">Your project</p>
+      <h2 id="h-contact">Need a mobile app taken from idea to the store?</h2>
+      <p>I design, build and ship Flutter apps with the process shown here. A few lines about your context are enough to start.</p>
+      <a class="btn" href="mailto:programandoando.mx@gmail.com?subject=Mobile%20project&amp;body=Company%3A%0AWhat%20you%20need%3A%0APlatforms%20%28Android%20/%20iOS%20/%20web%29%3A%0AIntegrations%20or%20backend%3A%0ATimeline%3A%0A">Email a project brief</a>
+      <ul class="social">
+        <li><a href="/en/apps/">See the other apps</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 ProgramandoAndo · No cookies, no trackers.</p>
+    <ul>
+      <li><a href="https://programandoandomx.github.io/recreo-mental-privacy/">Recreo Mental privacy</a></li>
+      <li><a href="https://programandoandomx.github.io/sheetify-privacy/">Sheetify privacy</a></li>
+      <li><a href="https://programandoandomx.github.io/bee-smart/privacidad/">Bee-Smart privacy</a></li>
+      <li><a href="/apps/sheetify/" hreflang="es" lang="es">Español</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

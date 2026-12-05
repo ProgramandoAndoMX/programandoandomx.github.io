@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bee-Smart: caso de estudio de una app Android | ProgramandoAndo</title>
+<meta name="description" content="Bee-Smart: práctica de deletreo en inglés para niños con reconocimiento de voz sin conexión en el teléfono, hecha con Flutter. Stack, decisiones y publicación.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111a2e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://programandoandomx.github.io/apps/bee-smart/">
+<link rel="alternate" hreflang="es" href="https://programandoandomx.github.io/apps/bee-smart/">
+<link rel="alternate" hreflang="en" href="https://programandoandomx.github.io/en/apps/bee-smart/">
+<link rel="alternate" hreflang="x-default" href="https://programandoandomx.github.io/apps/bee-smart/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProgramandoAndo">
+<meta property="og:title" content="Bee-Smart: caso de estudio de una app Android | ProgramandoAndo">
+<meta property="og:description" content="Bee-Smart: práctica de deletreo en inglés para niños con reconocimiento de voz sin conexión en el teléfono, hecha con Flutter. Stack, decisiones y publicación.">
+<meta property="og:url" content="https://programandoandomx.github.io/apps/bee-smart/">
+<meta property="og:image" content="https://programandoandomx.github.io/assets/img/og.png">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="mark-bg" width="32" height="32" rx="6"/><path class="mark-fg" d="M11 24V8h6.5a5 5 0 0 1 0 10H11"/><rect class="mark-dot" x="20" y="20" width="4" height="4"/></svg>ProgramandoAndo</a>
+    <nav class="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="/#servicios">Servicios</a></li>
+        <li><a href="/apps/" aria-current="page">Apps</a></li>
+        <li><a href="/about/">Acerca</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+        <li><a href="/en/apps/bee-smart/" hreflang="en" lang="en">EN</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="container">
+    <p class="breadcrumb"><a href="/apps/">Apps</a> / Bee-Smart</p>
+    <section class="app-hero" aria-labelledby="h-app">
+      <div>
+        <div class="app-head">
+          <img class="app-icon" src="/assets/img/bee-smart.webp" width="72" height="72" alt="Icono de Bee-Smart: una abeja con lentes redondos frente a un panal">
+          <span class="badge soon">En pruebas cerradas en Google Play</span>
+        </div>
+        <h1 id="h-app">Bee-Smart</h1>
+        <p class="lead">Práctica para concursos de deletreo en inglés, para alumnos de primaria en México: escucha la palabra y deletréala escribiendo o en voz alta, letra por letra. Funciona sin conexión y sin cuentas.</p>
+        <ul class="tags"><li>Android</li><li>Flutter</li><li>Reconocimiento de voz</li><li>Niños</li></ul>
+        <div class="actions">
+          <a class="btn" href="#screens">Ver capturas</a>
+          <a class="btn-link" href="https://programandoandomx.github.io/bee-smart/privacidad/">Privacidad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-shots">
+        <img class="shot" src="/assets/img/apps/bee-smart-home.webp" width="400" height="793" alt="Pantalla de inicio: la mascota abeja saluda y muestra listas de práctica para 6 a 7 años">
+        <img class="shot" src="/assets/img/apps/bee-smart-speak.webp" width="400" height="793" alt="Modo de voz: la app escuchó la letra R y espera las siguientes">
+      </div>
+    </section>
+    <ul class="facts" aria-label="Datos clave">
+      <li><strong>Flutter · Android</strong><span>un solo código</span></li>
+      <li><strong>Pruebas cerradas</strong><span>Google Play, producción pronto</span></li>
+      <li><strong>es · en</strong><span>interfaz en español, palabras en inglés</span></li>
+      <li><strong>Sin cuentas</strong><span>nada del niño se guarda</span></li>
+    </ul>
+  </div>
+
+  <section class="section" id="screens" aria-labelledby="h-screens">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Así funciona</p>
+        <h2 id="h-screens">El recorrido completo, sin instalar nada</h2>
+        <p>Elige una lista, escucha la palabra y deletréala escribiendo o hablando.</p>
+      </div>
+      <ul class="gallery" tabindex="0" aria-label="Capturas de pantalla; desliza hacia los lados">
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-home.webp" width="400" height="793" loading="lazy" alt="Inicio con listas por categoría: juguetes, familia, profesiones, comida"><figcaption>Listas por edad y categoría</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-list.webp" width="400" height="793" loading="lazy" alt="Detalle de la lista Familia: palabras nuevas, en práctica y dominadas"><figcaption>Avance por palabra</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-write.webp" width="400" height="793" loading="lazy" alt="Modo escribir: la palabra slide escrita y marcada como correcta"><figcaption>Escribir la palabra</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-speak.webp" width="400" height="793" loading="lazy" alt="Modo de voz: la app escuchó una letra y muestra las casillas de las demás"><figcaption>Deletrear en voz alta</figcaption></figure></li>
+        <li><figure><img class="shot" src="/assets/img/apps/bee-smart-feedback.webp" width="400" height="793" loading="lazy" alt="Retroalimentación: lo que dijiste comparado con cómo se escribe"><figcaption>Qué dijiste y cómo se escribe</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="h-what">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Qué hace</p>
+        <h2 id="h-what">Práctica para el concurso, en casa o en la escuela</h2>
+      </div>
+      <ul class="rows">
+        <li><h3>Listas</h3><p>Listas gratuitas por edad y categoría, más una lista propia. La app recuerda qué palabras son nuevas, cuáles están en práctica y cuáles ya se dominan.</p></li>
+        <li><h3>Dos formas de deletrear</h3><p>Escribiendo, o diciendo las letras en voz alta como en el concurso. La pronunciación de cada palabra la da la voz en inglés del propio teléfono.</p></li>
+        <li><h3>Pro para la familia</h3><p>Un pago único: listas propias sin límite y escanear una lista impresa. Sin anuncios y sin suscripciones.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-eng">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Por dentro</p>
+        <h2 id="h-eng">Stack y arquitectura</h2>
+        <p>Con qué está construida, y por qué.</p>
+      </div>
+      <dl class="spec">
+        <div><dt>Framework</dt><dd><strong>Flutter y Dart</strong>, Android primero. Todo el código Dart es multiplataforma; el modo de voz es solo para Android por ahora.</dd></div>
+        <div><dt>Núcleo</dt><dd>El motor de práctica es <strong>Dart puro</strong>, sin dependencias de Flutter, con <strong>Riverpod</strong> y go_router en la capa de app.</dd></div>
+        <div><dt>Reconocimiento de voz</dt><dd><strong>Vosk</strong>, con un modelo de inglés incluido en la app, llamado desde Dart por <strong>FFI</strong> en su propio isolate. Se carga la primera vez que el niño elige hablar y se libera al salir.</dd></div>
+        <div><dt>Lectura de texto</dt><dd><strong>Google ML Kit</strong> con su modelo latino incluido lee una lista fotografiada; la foto se borra en cuanto termina.</dd></div>
+        <div><dt>Voz de la app</dt><dd>El texto a voz en inglés del dispositivo: sin grabaciones ni servicio externo.</dd></div>
+        <div><dt>Compras</dt><dd><strong>Google Play Billing</strong> para el Pro de pago único, con restaurar compras, y <strong>códigos de desbloqueo firmados</strong> que se verifican sin conexión. Todo acceso a Pro pasa por un solo servicio de permisos.</dd></div>
+        <div><dt>Operación</dt><dd>Firebase <strong>Crashlytics</strong> solo con estado técnico; sin analítica.</dd></div>
+        <div><dt>Backend</dt><dd><strong>Ninguno.</strong> Sin cuentas ni servidores; el costo de operación es cero.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="h-dec">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Decisiones</p>
+        <h2 id="h-dec">Tres decisiones que la definieron</h2>
+      </div>
+      <ul class="cards">
+        <li><span class="kicker">Privacidad</span><h3>La voz del niño se queda en el teléfono</h3><p>El reconocimiento de voz corre en el dispositivo y el audio se procesa en memoria y se descarta. Además funciona en un salón sin Wi-Fi y no cuesta nada por uso.</p></li>
+        <li><span class="kicker">Rendimiento</span><h3>Un motor nativo, aislado</h3><p>El decodificador de Vosk corre en su propio isolate a través de FFI, así la interfaz nunca se traba. El modelo se carga solo cuando hace falta y se libera después.</p></li>
+        <li><span class="kicker">Arquitectura</span><h3>Una sola puerta para Pro</h3><p>La compra en Play, los códigos firmados y, más adelante, las licencias escolares alimentan un solo servicio de permisos. Ninguna pantalla revisa una compra directamente.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-del">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Calidad y entrega</p>
+        <h2 id="h-del">Cómo llega a producción</h2>
+      </div>
+      <dl class="spec">
+        <div><dt>Revisiones</dt><dd>Análisis estático estricto y pruebas automatizadas en cada cambio; el motor de práctica se prueba aparte de la interfaz. Una revisión automática del paquete compilado confirma que el motor nativo va incluido.</dd></div>
+        <div><dt>Cambios según su riesgo</dt><dd>Compras, voz y micrófono, código nativo, datos de niños y publicación reciben una revisión extra y una prueba en teléfonos reales.</dd></div>
+        <div><dt>Rutina de publicación</dt><dd>Paquete firmado, prueba cerrada en Google Play antes de producción, y una versión de depuración que convive con la de producción en el mismo teléfono.</dd></div>
+        <div><dt>Datos de niños</dt><dd>Sin cuentas, nombres ni grabaciones. Un filtro para adultos antes de compras y de enlaces externos. Política: <a href="https://programandoandomx.github.io/bee-smart/privacidad/">Privacidad de Bee-Smart</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" aria-labelledby="h-contact">
+    <div class="container">
+      <p class="eyebrow">Tu proyecto</p>
+      <h2 id="h-contact">¿Necesitas llevar una app móvil de la idea a la tienda?</h2>
+      <p>Diseño, construyo y publico apps con Flutter con el proceso que ves aquí. Unas líneas sobre tu contexto bastan para empezar.</p>
+      <a class="btn" href="mailto:programandoando.mx@gmail.com?subject=Proyecto%20m%C3%B3vil&amp;body=Empresa%3A%0AQu%C3%A9%20necesitas%3A%0APlataformas%20%28Android%20/%20iOS%20/%20web%29%3A%0AIntegraciones%20o%20backend%3A%0ATiempos%3A%0A">Envía un resumen de tu proyecto</a>
+      <ul class="social">
+        <li><a href="/apps/">Ver las demás apps</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 ProgramandoAndo · Sin cookies ni rastreadores.</p>
+    <ul>
+      <li><a href="https://programandoandomx.github.io/recreo-mental-privacy/">Privacidad de Recreo Mental</a></li>
+      <li><a href="https://programandoandomx.github.io/sheetify-privacy/">Privacidad de Sheetify</a></li>
+      <li><a href="https://programandoandomx.github.io/bee-smart/privacidad/">Privacidad de Bee-Smart</a></li>
+      <li><a href="/en/apps/bee-smart/" hreflang="en" lang="en">English</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
